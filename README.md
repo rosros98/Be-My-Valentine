@@ -6,6 +6,7 @@ It features a cute UI and a humorous interaction flow designed to surprise and d
 ---
 
 ## 🌸 Preview
+![demo-valentine](https://github.com/user-attachments/assets/87d8b1b4-2875-48a1-9715-8641b0823d1e)
 
 
 ---
